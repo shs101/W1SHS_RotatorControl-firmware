@@ -1,5 +1,5 @@
 {
-    "version":  "2.1",
+    "version":  "2.2",
     "url":  "https://raw.githubusercontent.com/shs101/W1SHS_RotatorControl-firmware/main/firmware/firmware.bin",
-    "notes":  "2.1 - servo power failsafe: the servos stay powered only while the controller is alive, so a crash or reset cuts their power instead of leaving them running, and a deliberate stop also cuts it (a limit stop does not). Requires the failsafe circuit, which is on the base board. Also: the dashboard warns when it is showing a stale snapshot; the update badge no longer offers the version already installed; a dead quadrature channel is now named; defaults match the base board (absolute encoder pins 8/17, display rotation 3). Same firmware for base board v1.1 and the planned v1.2."
+    "notes":  "2.2 - the absolute encoder reading now holds up when a transmitter is keyed near the rotator. Strong RF could make the controller reject most encoder readings, and very occasionally accept a wrong one (for example a stray reading near 346 degrees). Now nearly every reading is accepted: in testing at 100 W on 2 m and 75 W on 440, the longest stretch the controller had to bridge without a reading dropped from up to 7 seconds to about 1 second. Also: after a zero-offset change, the encoder cross-check no longer gets stuck reporting a disagreement. Same firmware for base board v1.1 and v1.2."
 }
