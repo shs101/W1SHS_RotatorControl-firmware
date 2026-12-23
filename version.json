@@ -1,5 +1,5 @@
 {
-    "version":  "2.2",
+    "version":  "2.3",
     "url":  "https://raw.githubusercontent.com/shs101/W1SHS_RotatorControl-firmware/main/firmware/firmware.bin",
-    "notes":  "2.2 - the absolute encoder reading now holds up when a transmitter is keyed near the rotator. Strong RF could make the controller reject most encoder readings, and very occasionally accept a wrong one (for example a stray reading near 346 degrees). Now nearly every reading is accepted: in testing at 100 W on 2 m and 75 W on 440, the longest stretch the controller had to bridge without a reading dropped from up to 7 seconds to about 1 second. Also: after a zero-offset change, the encoder cross-check no longer gets stuck reporting a disagreement. Same firmware for base board v1.1 and v1.2."
+    "notes":  "2.3 - fixes settings and position saves failing with \u0027Flash write failed\u0027 when the controller\u0027s settings storage had filled up. Your settings are kept. It now warns you if that storage runs low."
 }
