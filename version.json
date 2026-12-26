@@ -1,0 +1,5 @@
+{
+    "version":  "2.4",
+    "url":  "https://raw.githubusercontent.com/shs101/W1SHS_RotatorControl-firmware/main/firmware/firmware.bin",
+    "notes":  "2.4 - your settings and stored WiFi are kept. A new controller, or one with no stored WiFi, now always starts in WiFi setup mode (join W1SHS-Rotator-Setup)."
+}
